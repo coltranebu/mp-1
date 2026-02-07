@@ -1,0 +1,311 @@
+/* ***NO AI WAS USED IN THE CREATION OF THIS WEBSITE*** */
+
+* { /* This header is expected by the course */
+    margin: 0;
+    box-sizing: border-box;
+}
+
+/* This webpage will try to emulate the aesthetic of
+   Microsoft Office 2007. */
+
+body {
+    /* The following three lines of code make the background.
+       In order, they do the following:
+       1. set the background to an image of a gradient
+       2. make the background span 100% of the viewport
+       3. make it so that the background is fixed and does not
+          scroll with the rest of the page's content
+       I learned the functionalities of these three properties
+       through W3Schools:
+       https://www.w3schools.com/css/css3_gradients.asp
+       https://www.w3schools.com/cssref/css3_pr_background-size.php
+       https://www.w3schools.com/cssref/pr_background-attachment.php */
+    background-color: #6591cd; /* fallback */
+    background-image: linear-gradient(to bottom, #a4c3eb, #6591cd);
+    background-size: 100vw 100vh;
+    background-attachment: fixed;
+}
+
+/* The header frame allows for the actual content of the header to be purely between
+   the side whitespaces while maintaining the appearance of it extending past such
+   confines. This is done for aesthetic reasons and does not change the actual
+   content of the website. */
+#header-frame {
+    background-color: #c9d8ef; /* fallback */
+    background-image: linear-gradient(to bottom, #d9e5f3, #d4e0f1, #c9d8ef, #c9d8ef, #c9d8ef, #ccdcee, #d0e1f1, #d5e4f5, #afc4de);
+    border-bottom: #9fb4ce 1px solid; /* I know as we have discussed
+    in class that 1 pixel is virtually imperceptible, and here it is
+    by design. The one pixel border makes a more seamless transition
+    between elements than a two pixel border *in this case*. */
+    padding-top: 1vh;
+    padding-bottom: 1vh;
+
+    /* The following line adds a margin of reasonable height between the header and
+    the main/nav. This is intentional in order to resemble the look of a document in
+    a word processor. */
+    margin-bottom: calc(2px + 1vw);
+
+}
+
+header {
+    margin-left: 15vw;
+    margin-right: 15vw;
+    text-align: left;
+    font-family: Calibri, Arial, sans-serif;
+    font-style: italic;
+    color: black;
+}
+
+#nav-main {
+    display: flex;
+    flex-direction: row;
+    width: 100%;
+}
+
+nav {
+    display: inline;
+    width: 20vw;
+    height: 100vh;
+    margin: 0% 0% 0% 15%;
+    padding: 2%;
+    background-color: #f8f8f8;
+}
+
+nav ul {
+    list-style: none;
+    padding-left: 0%;
+}
+
+div.navbutton {
+    margin-bottom: 1vw;
+    padding: 5% 1% 5% 1%;
+    background: white;
+    border-color: black;
+    border-style: solid;
+    border-width: 1px; /* 1px detail, but works in conjunction with box shadow */
+    text-align: center;
+    font-size: calc(2px + 2vw);
+    font-family: Calibri, Arial, sans-serif;
+    box-shadow: 1px 1px 2px; /* citation: https://www.w3schools.com/cssref/css3_pr_box-shadow.php*/
+}
+div.navbutton a {
+    color: black;
+    text-decoration: none;
+}
+
+main {
+    display: block;
+    width: 50vw;
+    height: 100vh;
+    margin: 0% 15% 0% 0%;
+    padding: 2% 3% 2% 3%;
+    background-color: white;
+    font-family: Calibri, Arial, sans-serif;
+}
+
+main h1{
+    text-align: center;
+}
+
+main p {
+    font-size: calc(2px + 1.75vw);
+}
+
+main img {
+    max-width: 30%;
+    margin-right: 2vw;
+    object-fit: contain; /* citation: https://www.w3schools.com/css/css3_object-fit.asp */
+}
+
+main.long {
+    height: 140vh;
+}
+
+ul.big-list {
+    font-size: calc(2px + 1.75vw);
+}
+
+nav.long {
+    height: 140vh;
+}
+
+#side-img {
+    display: flex;
+    flex-direction: row;
+    width: 100%;
+}
+
+footer {
+    background-color: #c9d8ef; /* fallback */
+    background-image: linear-gradient(to bottom, #d9e5f3, #d4e0f1, #c9d8ef, #c9d8ef, #c9d8ef, #ccdcee, #d0e1f1, #d5e4f5, #afc4de);
+    text-align: center;
+    padding: 0.5% 15% 0.5% 15%;
+    color: black;
+    font-family: Calibri, Arial, sans-serif;
+}
+
+#skog {
+    max-width: 90%;
+    max-height: 80%;
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+#skog-back {
+    text-align: center;
+}
+
+#calc {
+    padding: 5%;
+    background-color: #c9d8ef; /* fallback */
+    background-image: linear-gradient(to bottom, #d9e5f3, #d4e0f1, #c9d8ef, #c9d8ef, #c9d8ef, #ccdcee, #d0e1f1, #d5e4f5, #afc4de);
+    border: 0.5vh solid #6591cd;
+    border-radius: 1.5vw;
+    text-align: center;
+}
+
+#inputs {
+    display: flex;
+}
+
+input {
+    font-size: calc(2px + 4vw);
+    width: 60%;
+    font-family: Arial, Calibri, sans-serif;
+    font-weight: bold;
+    font-style: italic;
+    /* The following line doesn't use calc() for font scaling,
+       but I think it is apt because it is 2px., i.e. the
+       baseline for calc() as we use it. */
+    text-shadow: 2px 2px #888888; /* Citation: https://www.w3schools.com/cssref/css3_pr_text-shadow.php */
+    background-color: #ced9c4;
+    text-align: left;
+}
+
+button {
+    width: 15%;
+    height: 6vw;
+    font-size: calc(2px + 3vw);
+    color: white;
+    background-color: #6591cd; /* fallback */
+    background-image: linear-gradient(to bottom, #a4c3eb, #6591cd);
+    border: 0.25vh solid #6591cd;
+    border-radius: 1vw;
+}
+
+button:active { /* Citation: https://www.w3schools.com/cssref/sel_active.php*/
+    background-color: #6591cd;
+    background-image: linear-gradient(to top, #a4c3eb, #6591cd);
+    font-size: calc(2px + 2.9vw);
+}
+
+#output {
+    margin-left: auto;
+    margin-right: auto;
+    width: 60%;
+    font-family: Arial, Calibri, sans-serif;
+    font-weight: bold;
+    font-style: italic;
+    text-shadow: 2px 2px #888888;
+    background-color: #ced9c4;
+    text-align: left;
+    border-style: solid;
+    border-width: 0.25vh;
+    border-top-color: #5e5e68;
+    border-left-color: #5e5e68;
+    border-bottom-color: #8e8e9c;
+    border-right-color: #8e8e9c;
+    padding: 0.25% 0.5% 0.25% 0.5%;
+    word-wrap: break-word; /* Citation: https://www.w3schools.com/cssref/css3_pr_word-wrap.php*/
+}
+
+#calc-output {
+    font-size: calc(2px + 4vw);
+}
+
+@media screen and (max-width: 750px) {
+    #header-frame {
+        margin-bottom: 1%;
+    }
+
+    header {
+        text-align: center;
+    }
+
+    #side-img {
+        display: block;
+    }
+
+    main img {
+        margin-right: 19%;
+        margin-left: 19%;
+        max-width: 60%;
+    }
+
+    #nav-main {
+        display: block;
+    }
+
+    main {
+        width: 90vw;
+        height: 100vh;
+        margin: 0% 5% 0% 5%;
+        padding: 2% 3% 2% 3%;
+    }
+
+    main p {
+        font-size: calc(2px + 3vw);
+    }
+
+    nav {
+        background-color: #00000000; /* transparent background */
+        display: block;
+        width: 100vw;
+        height: auto;
+        margin: 0% 0% 0% 0%;
+        padding: 2%;
+    }
+
+    nav ul {
+        display: flex;
+        padding-left: 0%;
+    }
+
+    div.navbutton {
+        margin-left: 0.5vw;
+        margin-right: 0.5vw;
+        padding: 5% 0% 5% 0%;
+        width: 15vw;
+        font-size: calc(2px + 2.75vw);
+    }
+
+    main.long {
+        height: 125vh;
+    }
+
+    nav.long {
+        height: auto;
+    }
+
+    ul.big-list {
+        font-size: calc(2px + 3vw);
+    }
+
+    h2 {
+        text-align: center;
+    }
+
+    h3 {
+        text-align: center;
+    }
+
+    button {
+        height: 11vw;
+        font-size: calc(2px + 6vw);
+    }
+
+    button:active { /* Citation: https://www.w3schools.com/cssref/sel_active.php*/
+        font-size: calc(2px + 5.8vw);
+    }
+}
